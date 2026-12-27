@@ -1,0 +1,23 @@
+{
+  "title": "Kora Tea: matcha launch kickoff",
+  "summary": "The team agreed the plan for the January 15 matcha launch. Paid media will test two audiences per platform on a $15k first-month budget, with a $10k fallback scenario. Klaviyo will run a waitlist flow before launch and a three-email launch sequence. The landing page will be built so subscriptions can be turned on later, pending a finance check.",
+  "decisions": [
+    "Launch date is January 15; product lands in the warehouse January 9.",
+    "Paid media starts with two audiences per platform for the first two weeks.",
+    "Landing page ships without subscriptions but built to enable them later.",
+    "Weekly launch report goes to Kora Tea's Slack channel every Monday at 9."
+  ],
+  "action_items": [
+    {"title": "Send media plan with $15k and $10k scenarios", "owner": "Lucia", "due": "2026-12-18", "priority": "high", "context": "Meta and TikTok, two audiences per platform. Include what gets cut at $10k.", "client_facing": true, "quote": "I can have the media plan ready by Friday."},
+    {"title": "Deliver product photos to Mateo", "owner": "Priya", "due": "2026-12-22", "priority": "urgent", "context": "Blocks the Klaviyo templates and the waitlist flow.", "client_facing": false, "quote": "I'll get them to you by the 22nd."},
+    {"title": "Launch Klaviyo waitlist flow", "owner": "Mateo", "due": "2026-12-23", "priority": "high", "context": "Builds demand before launch. Depends on photos arriving by the 22nd.", "client_facing": true, "quote": "I'll have the waitlist flow live on the 23rd"},
+    {"title": "Draft 3-email launch sequence for review", "owner": "Mateo", "due": "2027-01-06", "priority": "normal", "context": "Draft goes to Priya for review before the 15th.", "client_facing": true, "quote": "the launch sequence in draft for review by January 6th"},
+    {"title": "Share landing page staging link", "owner": "Tomas", "due": "2027-01-08", "priority": "high", "context": "New Shopify template; build so subscriptions can be switched on later.", "client_facing": true, "quote": "I'll have a staging link by January 8th."},
+    {"title": "Confirm subscription app cost with finance", "owner": "Priya", "due": null, "priority": "normal", "context": "Decides whether subscriptions are on at launch.", "client_facing": false, "quote": "Let me check with finance about the subscription app cost."},
+    {"title": "Set up Monday 9am launch report in client Slack", "owner": "Sofia", "due": null, "priority": "normal", "context": "Weekly number Priya can show her CEO.", "client_facing": true, "quote": "I'll set that up."},
+    {"title": "Send updated SOW with launch scope", "owner": "Sofia", "due": "2026-12-17", "priority": "high", "context": "Align on hours before work starts.", "client_facing": true, "quote": "I'll send the updated statement of work with the launch scope by Thursday"}
+  ],
+  "open_questions": ["Will subscriptions be available at launch? Waiting on finance."],
+  "risks": ["If photos slip past December 22, the waitlist flow slips and the team loses a week of list building."],
+  "recap_email": "Hi Priya,\n\nThanks for the time today. Quick recap so we're all on the same page:\n\n- Launch is January 15 (stock lands the 9th).\n- Lucia sends the media plan with $15k and $10k scenarios on Friday.\n- You'll send product photos by the 22nd; Mateo launches the waitlist flow on the 23rd and the launch emails are in draft by January 6.\n- Tomas shares a staging link by January 8, built so subscriptions can be switched on later.\n- I'll send the updated SOW by Thursday and set up the Monday 9am report in your Slack.\n\nThe one thing to watch is the photos: if they slip, the waitlist slips with them.\n\nBest,\nSofia"
+}

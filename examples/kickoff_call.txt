@@ -1,0 +1,19 @@
+Sofia (Agency, Account Lead): Thanks everyone for jumping on. Goal today is to lock the plan for the January launch of the new matcha line. Priya, do you want to start with where things are on your side?
+Priya (Kora Tea, Head of Growth): Sure. Product arrives in the warehouse January 9th. We want the launch live on the 15th. Budget for paid is fifteen thousand for the first month, and I need to be able to show my CEO a weekly number.
+Sofia (Agency, Account Lead): Got it. Lucia, is fifteen K enough to test properly across Meta and TikTok?
+Lucia (Agency, Paid Media): It's enough if we keep it to two audiences per platform for the first two weeks. I'd rather not spread it thinner. I can have the media plan ready by Friday.
+Priya (Kora Tea, Head of Growth): Friday works. Can you include what you'd cut if we had to go to ten?
+Lucia (Agency, Paid Media): Yes, I'll add a ten K scenario.
+Sofia (Agency, Account Lead): Mateo, emails.
+Mateo (Agency, Email): For Klaviyo I'd do a three email launch sequence plus a waitlist flow starting now, so we build demand before the 15th. I need the product photos to build the templates though.
+Priya (Kora Tea, Head of Growth): Photos are with our photographer. I'll get them to you by the 22nd.
+Mateo (Agency, Email): Perfect. Then I'll have the waitlist flow live on the 23rd and the launch sequence in draft for review by January 6th.
+Sofia (Agency, Account Lead): Tomas, the landing page.
+Tomas (Agency, Shopify Dev): I can build it as a new Shopify template. One question: do you want the subscription option on day one? It changes the build quite a bit.
+Priya (Kora Tea, Head of Growth): Honestly I don't know yet. Let me check with finance about the subscription app cost.
+Sofia (Agency, Account Lead): Let's not block on it. Tomas, build it so subscriptions can be switched on later.
+Tomas (Agency, Shopify Dev): Okay. That's fine. I'll have a staging link by January 8th.
+Priya (Kora Tea, Head of Growth): Great. On reporting, the weekly number, can it just land in Slack every Monday?
+Sofia (Agency, Account Lead): Yes. Decision then: weekly launch report in your Slack channel every Monday at 9. I'll set that up. One risk I want to flag: if photos slip past the 22nd, the waitlist flow slips and we lose a week of list building.
+Priya (Kora Tea, Head of Growth): Understood. I'll push the photographer.
+Sofia (Agency, Account Lead): Last thing, I'll send the updated statement of work with the launch scope by Thursday so we're aligned on hours. Anything else? No? Great, thanks all.
